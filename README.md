@@ -27,8 +27,6 @@ $ mission
 Build technology that makes a difference.
 ```
 
----
-
 ### ⚡ What I'm Working On
 
 - 🤖 Exploring Generative AI and Large Language Models.
@@ -63,6 +61,7 @@ Build technology that makes a difference.
 
 ---
 
+
 ### 🚀 Featured Projects
 
 | Project | Description |
@@ -80,12 +79,9 @@ Build technology that makes a difference.
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=urz-thejas&layout=compact&theme=tokyonight&hide_border=true)
 
----
-
 ### 🐍 Contribution Snake
 
 ![Contribution Snake](https://raw.githubusercontent.com/urz-thejas/urz-thejas/output/github-contribution-grid-snake-dark.svg)
-
 ---
 
 ### 🌐 Connect With Me
