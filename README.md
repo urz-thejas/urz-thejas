@@ -75,14 +75,15 @@ Build technology that makes a difference.
 
 ### 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=urz-thejas&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=urz-thejas&layout=compact&theme=tokyonight&hide_border=true)
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=urz-thejas&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=urz-thejas&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 ### 🐍 Contribution Snake
 
-![Contribution Snake](https://raw.githubusercontent.com/urz-thejas/urz-thejas/output/github-contribution-grid-snake-dark.svg)
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/urz-thejas/urz-thejas/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</p>
 
 ### 🌐 Connect With Me
 
